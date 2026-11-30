@@ -1,0 +1,11 @@
+@model List<News>
+<p class="eyebrow">Personal blog</p>
+<h1>Latest stories</h1>
+@foreach (var item in Model)
+{
+    <article>
+        <time datetime="@item.PublishedAt.ToString("yyyy-MM-dd")">@item.PublishedAt.ToString("MMMM d, yyyy")</time>
+        <h2>@item.Title</h2>
+        <p>@item.Summary</p>
+    </article>
+}

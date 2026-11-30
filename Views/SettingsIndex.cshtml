@@ -1,0 +1,9 @@
+@model string
+<p class="eyebrow">Preferences</p>
+<h1>Reading settings</h1>
+<p>Choose a theme for this blog. Your choice will be remembered on your next visit.</p>
+<form asp-action="Save" method="post">
+    <label><input type="radio" name="theme" value="light" checked="@(Model == "light")" /> Light theme</label>
+    <label><input type="radio" name="theme" value="dark" checked="@(Model == "dark")" /> Dark theme</label>
+    <button type="submit">Save settings</button>
+</form>
